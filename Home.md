@@ -24,7 +24,7 @@ The following parameters can be tuned in `SharPy`:
 - `method`: The optimization method used to minimize the difference between the measured PDDF and the synthetic PDDF. The default method is `BFGS`.
 - `mode`: The speed of the optimization process. There are three options: `fast`, `medium`, and `slow`. The default mode is `slow`.
 - `fend`: The file format of the input file. The two options are `out` and `pickle`. The default is `out`.
-- `s`: The standard deviation of the size distribution. The default is `0.15`.
+- `s`: The standard deviation of the size distribution. The default is `0.25`.
 - `m`: The mean of the size distribution. The default is `50`.
 - `dist`: The type of the size distribution. The two options are `lognorm` and `normal`. The default is `lognorm`.
 - `R_size`: The number of data points used for the single-particle PDDF. The default is `51`.
@@ -36,11 +36,8 @@ The following parameters can be tuned in `SharPy`:
 Here is an example of how to use `SharPy`:
 
 ```
-import SharPy
-
 # read the input file
 input_fname = 'example.out'
-pdf_sync = SharPy.readpddf(input_fname)
 
 # set the size distribution parameters
 s = 0.15
