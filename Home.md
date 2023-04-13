@@ -1,4 +1,5 @@
 # Welcome to the SharPy wiki!
+![](logo.png)
 
 ### Update 2023/04/07
 
