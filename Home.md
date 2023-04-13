@@ -1,5 +1,5 @@
 # Welcome to the SharPy wiki!
-![](logo.png)
+<img src="https://github.com/wsy94/SharPy/blob/main/logo.png" width="150" height="150">
 
 ### Update 2023/04/07
 
